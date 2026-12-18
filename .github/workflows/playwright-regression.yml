@@ -1,13 +1,11 @@
 name: Playwright Regression Tests
 
 on:
-  workflow_dispatch:   # manual trigger
-  schedule:
-    - cron: '0 2 * * 1' # every Monday at 2 AM
+  workflow_dispatch:   # manual trigger only
 
 jobs:
   regression-tests:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
 
     steps:
       - name: Checkout repository
